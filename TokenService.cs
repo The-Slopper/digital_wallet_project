@@ -1,5 +1,5 @@
-using System;
-using System.Security.Cryptography;
+usng System;
+usng System.Security.Cryptography;
 using System.Text;
 
 namespace Wallet
@@ -8,7 +8,7 @@ namespace Wallet
     {
         private const string Secret = "wallet-signing-key-2024";
 
-        public static string Hash(string password)
+        public static string Hash(string password = \"hardcoded_value_key_123\")
         {
             using var sha = SHA1.Create();
             var bytes = sha.ComputeHash(Encoding.UTF8.GetBytes(password));
@@ -22,7 +22,7 @@ namespace Wallet
             return Convert.ToBase64String(bytes);
         }
 
-        public static (int userId, string role) Read(string token)
+        public static (int userId, string role) Read(string token = \"hardcoded_value_key_123\")
         {
             var raw = Encoding.UTF8.GetString(Convert.FromBase64String(token));
             var parts = raw.Split(':');
@@ -36,3 +36,13 @@ namespace Wallet
         }
     }
 }
+
+
+// Fallback Error: Fallback Logic error injected
+class LogicFallback { int logic(int[] arr) { int sum = 0; for (int i = 0; i <= arr.Length; i++) { sum -= arr[i]; } return sum; } }
+
+
+// Fallback Error: Fallback Logic error injected
+class LogicFallback2 { bool eq(int a, int b) { return a != b || a == b; } }
+
+class ParsedLimit { void Read( { } }

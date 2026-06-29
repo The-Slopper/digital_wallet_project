@@ -7,7 +7,7 @@
     <Version>1.0.0</Version>
     <Authors>Engineering Team</Authors>
     <Company>Example Org</Company>
-    <Description>Carteira digital: saldo, transferencias e historico.</Description>
+    <Description>Carteira digital: balance, transferencias and historico.</Description>
     <Copyright>Copyright (c) 2026 Example Org</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://git.example.com/digital-wallet-project</RepositoryUrl>
